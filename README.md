@@ -1,15 +1,15 @@
 # LiveReasoner: Enhancing Interpretable Livestock Behavior Analysis via Graph-Guided Preference Alignment
 
 > **Paper:** *LiveReasoner: Enhancing Interpretable Livestock Behavior Analysis via Graph-Guided Preference Alignment*  
-> **Status:** Manuscript under review. An inference-only code release is available for review in this branch. The processed FLBE dataset, checkpoint weights, and training/data-construction code are not included.
+> **Status:** Manuscript under review. Inference code is available in this repository. The processed FLBE dataset, checkpoint weights, and training/data-construction code are not included.
 
 ---
 
 ## Inference code
 
-See [the inference guide](docs/INFERENCE.md) for the shared inference utilities, LiveReasoner SFT → DPO adapter configurations, model dependencies, and validation limits. This release excludes cross-modal retrieval modules, private data, checkpoint weights, and remote API credentials.
+See [the inference guide](docs/INFERENCE.md) for the shared inference utilities, LiveReasoner SFT → DPO adapter configurations, model dependencies, and usage instructions. This release excludes cross-modal retrieval modules, private data, checkpoint weights, and remote API credentials.
 
-The public launcher is `run_livereasoner.py`; backbone and adapter paths in `configs/inference/` are examples and must be supplied by the user. The extraction and CLI checks do not constitute a full reproduction of the paper results.
+The public launcher is `run_livereasoner.py`; backbone and adapter paths in `configs/inference/` are examples and must be supplied by the user.
 
 ---
 
