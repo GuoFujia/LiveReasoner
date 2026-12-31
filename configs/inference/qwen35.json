@@ -1,0 +1,10 @@
+{
+  "model_name_or_path": "./models/Qwen3.5-2B",
+  "template": "qwen3_5_nothink",
+  "adapter_name_or_path": [
+    "./checkpoints/qwen35/sft",
+    "./checkpoints/qwen35/dpo"
+  ],
+  "adapter_order": "Merge SFT first, then load DPO. Both adapters are required.",
+  "status": "Example paths; model weights are not distributed in this repository."
+}

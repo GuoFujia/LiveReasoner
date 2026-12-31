@@ -1,0 +1,63 @@
+{
+  "python_compile": {
+    "files": 33,
+    "errors": []
+  },
+  "public_content_scan": {
+    "hits": []
+  },
+  "shell_syntax": {
+    "returncode": 0,
+    "stderr": ""
+  },
+  "cli_help": [
+    {
+      "file": "new_inference/run_internvl_batch_inference.py",
+      "returncode": 0,
+      "detail": "CLI import and argument parsing passed; no model weights loaded."
+    },
+    {
+      "file": "new_inference/run_internvl_batch_inference_parallel.py",
+      "returncode": 0,
+      "detail": "CLI import and argument parsing passed; no model weights loaded."
+    },
+    {
+      "file": "new_inference/run_internvl_single_inference.py",
+      "returncode": 0,
+      "detail": "CLI import and argument parsing passed; no model weights loaded."
+    },
+    {
+      "file": "new_inference/run_llava_batch_inference.py",
+      "returncode": 0,
+      "detail": "CLI import and argument parsing passed; no model weights loaded."
+    },
+    {
+      "file": "new_inference/run_llava_batch_inference_parallel.py",
+      "returncode": 0,
+      "detail": "CLI import and argument parsing passed; no model weights loaded."
+    },
+    {
+      "file": "new_inference/run_llava_single_inference.py",
+      "returncode": 0,
+      "detail": "CLI import and argument parsing passed; no model weights loaded."
+    },
+    {
+      "file": "new_inference/run_qwen_batch_inference.py",
+      "returncode": 0,
+      "detail": "CLI import and argument parsing passed; no model weights loaded."
+    },
+    {
+      "file": "new_inference/run_qwen_batch_inference_parallel.py",
+      "returncode": 0,
+      "detail": "CLI import and argument parsing passed; no model weights loaded."
+    }
+  ],
+  "portable_cli_help": {
+    "returncode": 0
+  },
+  "existing_qwen25_checkpoint_dry_run": {
+    "returncode": 0,
+    "detail": "Validates real local SFT and DPO files without GPU loading; private paths omitted from report."
+  },
+  "gpu_generation": "Not run during release preparation."
+}

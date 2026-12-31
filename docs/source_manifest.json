@@ -1,0 +1,251 @@
+[
+  {
+    "file": "new_inference/run_llava_single_inference.py",
+    "source": "new_inference/run_llava_single_inference.py",
+    "category": "shared_inference",
+    "original_sha256": "da893699a300a4abb612a17ab1704e5eb6089d720cb3afa487cd3ba6c615c041",
+    "changes": "Replaced deployment-specific absolute paths with repository-relative examples."
+  },
+  {
+    "file": "new_inference/run_llava_batch_inference.py",
+    "source": "new_inference/run_llava_batch_inference.py",
+    "category": "shared_inference",
+    "original_sha256": "b72f5a7c55a5a9cc7c09ed1dd9d44d1898105979aeeefc1d7f8145edb60fcb23",
+    "changes": "Replaced deployment-specific absolute paths with repository-relative examples."
+  },
+  {
+    "file": "new_inference/run_llava_batch_inference_parallel.py",
+    "source": "new_inference/run_llava_batch_inference_parallel.py",
+    "category": "shared_inference",
+    "original_sha256": "1e107d0625611a92fcbc0a67b10f1487857d037fe58181af6dca172fd3e6c508",
+    "changes": "Replaced deployment-specific absolute paths with repository-relative examples."
+  },
+  {
+    "file": "new_inference/run_qwen_batch_inference.py",
+    "source": "new_inference/run_qwen_batch_inference.py",
+    "category": "shared_inference",
+    "original_sha256": "0bb7add4fc24672b3fecef223532e3c70d40abde8781294e7935f6f0d9d59ef9",
+    "changes": "Replaced deployment-specific absolute paths with repository-relative examples."
+  },
+  {
+    "file": "new_inference/run_qwen_batch_inference_parallel.py",
+    "source": "new_inference/run_qwen_batch_inference_parallel.py",
+    "category": "shared_inference",
+    "original_sha256": "6f3e11d3faf1a47033359052f6a713521b4db4373a785ad7bb74752f728fa3a0",
+    "changes": "Replaced deployment-specific absolute paths with repository-relative examples."
+  },
+  {
+    "file": "new_inference/run_internvl_single_inference.py",
+    "source": "new_inference/run_internvl_single_inference.py",
+    "category": "shared_inference",
+    "original_sha256": "e6b0967534324d095a85559e62c8dbc9f835f4dbf5dd4d6ec70249a1047c6785",
+    "changes": "Replaced deployment-specific absolute paths with repository-relative examples."
+  },
+  {
+    "file": "new_inference/run_internvl_batch_inference.py",
+    "source": "new_inference/run_internvl_batch_inference.py",
+    "category": "shared_inference",
+    "original_sha256": "4ebd99d2618ae42db0d29c6e7c10b83046002c03df7c213a23b019b4adce4cc1",
+    "changes": "Replaced deployment-specific absolute paths with repository-relative examples."
+  },
+  {
+    "file": "new_inference/run_internvl_batch_inference_parallel.py",
+    "source": "new_inference/run_internvl_batch_inference_parallel.py",
+    "category": "shared_inference",
+    "original_sha256": "d2540e1de71dd0bf09effcfc6a8f8e6ffe281d088193345ab78d9a32be1fb0e7",
+    "changes": "Replaced deployment-specific absolute paths with repository-relative examples."
+  },
+  {
+    "file": "third_party/llava/llava/__init__.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/__init__.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "52508db720555fae39081e92e8b7f26244df4153b5f3f6bc7bd4a647b7071310",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/constants.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/constants.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "05caa532060f61b30cada5ba23da0f4bf640c898298913f768653583482e5901",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/conversation.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/conversation.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "5afd26fa231082cb6fdc100c3887d663f72d8c99a93dcdd285dac303ca72e45c",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/mm_utils.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/mm_utils.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "5551c1a52ea5e7d6e4ae5ad5da430271b0cd648b044a9b812127a49f46895bcf",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/utils.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/utils.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "b51a3ef996597b7d8b7a54e280529985a7154992bd863209bdbc761b8b397102",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/model/utils.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/model/utils.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "a6beb41c51d7a124547188d10bf0b7f4ea613b1ecccf165601b96de525664241",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/model/builder.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/model/builder.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "901a83fe993168b60e5632872ce230aa23e7c404e5e1b3f1ea04cd13d6dc9b81",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/model/__init__.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/model/__init__.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "ee39b249ed24855167f1d22459f04a8c13aa06d06f3778573175013d5b5fecd5",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/model/consolidate.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/model/consolidate.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "d7d8c75a1173ab3b616a84093c98e7d1e04783de7489644a34816c3e7d88df9f",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/model/apply_delta.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/model/apply_delta.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "ddf4b680787dd76e659806c96e6cee5c156b913ff6f6e78aa70a347594b8ad79",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/model/make_delta.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/model/make_delta.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "c315a9bf0c288cff8a5de1aba46ad348ae544de94439b0e8c36ad6fc260fdad2",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/model/llava_arch.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/model/llava_arch.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "358e10bacea509218477ba8468b550a61c622577eb3af84a517a5e52818e0ae4",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/model/multimodal_encoder/builder.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/model/multimodal_encoder/builder.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "cfd991512d808afd8fb0639b9231dd768da1c8ab800c7539c8ed1545b7b25f76",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/model/multimodal_encoder/clip_encoder.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/model/multimodal_encoder/clip_encoder.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "47a3759c277d34447535dc3b950f7025ef20828b082254a959d2db276091601f",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/model/multimodal_projector/builder.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/model/multimodal_projector/builder.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "19f127682ffad6a7bb71a35fc7a463dbb3eb76594180ba54931bee02331a0bd9",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/model/language_model/llava_llama.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/model/language_model/llava_llama.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "ceb6fa80b7282a51d6224d26e1e1c05617612f9ed4ab3e38dd445cca725d2826",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/model/language_model/llava_mpt.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/model/language_model/llava_mpt.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "1a4a8e900501299dcae2839053c45a6cfe3ab601189010952f4bba5b85c5e3e8",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/llava/model/language_model/llava_mistral.py",
+    "source": "MODEL/DPO_MODEL/LLaVA/llava/model/language_model/llava_mistral.py",
+    "category": "shared_llava_runtime",
+    "original_sha256": "2fbd8141fee2cf00f9a3e5485d18b88199c5221a3f4952acdad65c8ebe0fe913",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "third_party/llava/LICENSE",
+    "source": "MODEL/DPO_MODEL/LLaVA/LICENSE",
+    "category": "shared_llava_runtime",
+    "original_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "changes": "Runtime-only snapshot; deployment paths replaced if present; upstream license retained."
+  },
+  {
+    "file": "configs/inference/qwen25.json",
+    "source": "experiments/dpo_backfill_v1/models/qwen25/inference_manifest.json",
+    "category": "livereasoner_deployment",
+    "changes": "Replaced private model and adapter paths with public examples; retained adapter order and template."
+  },
+  {
+    "file": "configs/inference/qwen3.json",
+    "source": "experiments/dpo_backfill_v1/models/qwen3/inference_manifest.json",
+    "category": "livereasoner_deployment",
+    "changes": "Replaced private model and adapter paths with public examples; retained adapter order and template."
+  },
+  {
+    "file": "configs/inference/qwen35.json",
+    "source": "experiments/dpo_backfill_v1/models/qwen35/inference_manifest.json",
+    "category": "livereasoner_deployment",
+    "changes": "Replaced private model and adapter paths with public examples; retained adapter order and template."
+  },
+  {
+    "file": "third_party/internvl3/internvl3_local/__init__.py",
+    "source": "InternVL3-2B/internvl3_local/__init__.py",
+    "category": "shared_internvl_runtime",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "changes": "None; local inference runtime snapshot."
+  },
+  {
+    "file": "third_party/internvl3/internvl3_local/configuration_internvl_chat.py",
+    "source": "InternVL3-2B/internvl3_local/configuration_internvl_chat.py",
+    "category": "shared_internvl_runtime",
+    "original_sha256": "6524e6deae6c318543d1022a599f011120f5a970eaa25f1118e7f5d0e346710c",
+    "changes": "None; local inference runtime snapshot."
+  },
+  {
+    "file": "third_party/internvl3/internvl3_local/conversation.py",
+    "source": "InternVL3-2B/internvl3_local/conversation.py",
+    "category": "shared_internvl_runtime",
+    "original_sha256": "b1b9f280e9cb9211e519e2b8071002b57cc742aadb2f49b05fa674ee3c7d83ee",
+    "changes": "None; local inference runtime snapshot."
+  },
+  {
+    "file": "third_party/internvl3/internvl3_local/modeling_internvl_chat.py",
+    "source": "InternVL3-2B/internvl3_local/modeling_internvl_chat.py",
+    "category": "shared_internvl_runtime",
+    "original_sha256": "76fe595f04acd077d168f038a15c697d1c66093a0c000bffb0568dfa90095ba8",
+    "changes": "None; local inference runtime snapshot."
+  },
+  {
+    "file": "third_party/internvl3/internvl3_local/configuration_intern_vit.py",
+    "source": "InternVL3-2B/internvl3_local/configuration_intern_vit.py",
+    "category": "shared_internvl_runtime",
+    "original_sha256": "22dd687a5f142985407675fc6b1dc688c2ded93e54192543ecf28ef495a6efa8",
+    "changes": "None; local inference runtime snapshot."
+  },
+  {
+    "file": "third_party/internvl3/internvl3_local/modeling_intern_vit.py",
+    "source": "InternVL3-2B/internvl3_local/modeling_intern_vit.py",
+    "category": "shared_internvl_runtime",
+    "original_sha256": "d3e0f68f29e86be1f3e6e101dc45303ec24e5115e0034de101665972576eb348",
+    "changes": "None; local inference runtime snapshot."
+  }
+]
