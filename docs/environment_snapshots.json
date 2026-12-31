@@ -1,0 +1,28 @@
+{
+  "note": "Observed installed versions in separate server environments; not clean-install validation.",
+  "qwen_llamafactory": {
+    "torch": "2.13.0",
+    "transformers": "5.8.0",
+    "peft": "0.18.1",
+    "accelerate": "1.11.0",
+    "pillow": "11.3.0",
+    "torchvision": "0.28.0",
+    "trl": "0.24.0"
+  },
+  "llava": {
+    "torch": "2.1.2",
+    "transformers": "4.37.2",
+    "peft": "0.10.0",
+    "accelerate": "0.21.0",
+    "pillow": "10.4.0",
+    "torchvision": "0.16.2"
+  },
+  "internvl3": {
+    "torch": "2.9.1",
+    "transformers": "4.57.3",
+    "peft": "0.10.0",
+    "accelerate": "0.34.2",
+    "pillow": "12.0.0",
+    "torchvision": "0.24.1"
+  }
+}
